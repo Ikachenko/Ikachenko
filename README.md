@@ -11,10 +11,11 @@ I'm a engineering sciences student who's passionate about microchips and semicon
 ##
 ### Stats
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ikachenko&show_icons=true&theme=transparent&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ikachenko&layout=compact&theme=transparent&hide_border=false" />
+  <img height="165" src="https://readme-stats-github.pages.dev/api?username=Ikachenko&theme=shadow" />
+  <img height="165" src="https://readme-stats-github.pages.dev/api/top-langs?username=Ikachenko&theme=shadow" />
 </p>
 
 ##
 ### Current Projects
 ![Luma. Stats](https://readme-stats-github.pages.dev/api/repo?username=ikachenko&repo=Luma.&theme=transparent)
+![Surfire Stats](https://readme-stats-github.pages.dev/api/repo?username=Ikachenko&repo=Surfire&theme=shadow)
