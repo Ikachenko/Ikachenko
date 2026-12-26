@@ -20,35 +20,35 @@
 
   <!-- System information -->
   <g font-family="monospace" font-size="14">
-    <text x="650" y="82" font-size="16" font-weight="bold" fill="#1793d1">arch@thinkpad</text>
+    <text x="650" y="82" font-size="16" font-weight="bold" fill="#1793d1">ikachenko@elektro</text>
     <text x="650" y="101" fill="#6e7681">────────────────────────────</text>
 
     <g font-weight="bold" fill="#1793d1">
       <text x="650" y="129">OS:</text>
       <text x="650" y="153">Host:</text>
-      <text x="650" y="177">Kernel:</text>
-      <text x="650" y="201">Shell:</text>
-      <text x="650" y="225">CPU:</text>
-      <text x="650" y="249">GPU:</text>
-      <text x="650" y="273">Memory:</text>
-      <text x="650" y="297">Editor:</text>
+      <text x="650" y="177">Class:</text>
+      <text x="650" y="201">Interests:</text>
+      <text x="650" y="225">Studying:</text>
+      <text x="650" y="249">WIP:</text>
+      <text x="650" y="273"></text>
+      <text x="650" y="297"></text>
     </g>
 
     <g fill="#c9d1d9">
-      <text x="735" y="129">Arch Linux x86_64</text>
-      <text x="735" y="153">ThinkPad T14 Gen 2</text>
-      <text x="735" y="177">Linux 6.x</text>
-      <text x="735" y="201">zsh</text>
-      <text x="735" y="225">Intel Core i7-1185G7</text>
-      <text x="735" y="249">Intel Iris Xe Graphics</text>
-      <text x="735" y="273">16GB RAM</text>
-      <text x="735" y="297">Neovim / VS Code</text>
+      <text x="750" y="129">Windows 11 (DEBLOATED)</text>
+      <text x="750" y="153">Thinkpad T14 Gen 2 (i7 11th Gen)</text>
+      <text x="750" y="177">Aspiring Electrical Engineer</text>
+      <text x="750" y="201">Semiconductors / Microchips</text>
+      <text x="750" y="225">C++ and System Verilog</text>
+      <text x="750" y="249">Redstone Scientific Calculator 👀</text>
+      <text x="750" y="273"></text>
+      <text x="750" y="297"></text>
     </g>
   </g>
 
   <!-- Prompt -->
-  <text x="32" y="300" font-family="monospace" font-size="12" fill="#1793d1">[arch@thinkpad ~]$</text>
-  <rect x="178" y="289" width="7" height="14" fill="#1793d1"/>
+  <text x="32" y="300" font-family="monospace" font-size="12" fill="#1793d1">[ikachenko@elektro ~]$</text>
+  <rect x="240" y="289" width="7" height="14" fill="#1793d1"/>
 
   <!-- Color palette -->
   <g transform="translate(965,301)">
