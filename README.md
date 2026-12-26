@@ -14,10 +14,7 @@
 [![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#) [![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?logo=openjdk&logoColor=white)](#) ![Static Badge](https://img.shields.io/badge/Verilog%20HDL-grey)
 ##
 ### Stats
-<p>
-  <img height="165" src="https://readme-stats-github.pages.dev/api?username=Ikachenko&theme=shadow" />
-  <img height="165" src="https://readme-stats-github.pages.dev/api/top-langs?username=Ikachenko&theme=shadow" />
-</p>
+[![Ikachenko's GitHubCard](https://githubcard.com/Ikachenko.svg?d=Nf44Fdm_QeJy)](https://githubcard.com/Ikachenko/card?utm_source=github&utm_medium=readme)
 
 ##
 ### Current Projects
