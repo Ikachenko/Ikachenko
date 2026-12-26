@@ -12,33 +12,28 @@
   <text x="260" y="29" font-family="monospace" font-size="14" fill="#e6edf3">fastfetch</text>
   <line x1="16" y1="44" x2="1084" y2="44" stroke="#21262d"/>
 
-  <!-- Original ASCII artwork, indentation preserved -->
-  <g transform="translate(35, 0)"
-     fill="#1793d1"
-     font-family="monospace"
-     font-size="10"
-     xml:space="preserve">
-    <text x="0" y="120" style="white-space: pre;">
-      <tspan x="0" dy="0">                                                –</tspan>
-      <tspan x="0" dy="12">                                              . O+  `</tspan>
-      <tspan x="0" dy="12">                                            ` OOO /</tspan>
-      <tspan x="0" dy="12">                                         ` +OOOO :</tspan>
-      <tspan x="0" dy="12">                                      ` +OOOOOO :</tspan>
-      <tspan x="0" dy="12">                                      - +OOOOOO+ :</tspan>
-      <tspan x="0" dy="12">                                  ` / : - : + +OOOO+ :</tspan>
-      <tspan x="0" dy="12">                                ` / ++++ / +++++++ :</tspan>
-      <tspan x="0" dy="12">                              ` / ++++++++++++++ :</tspan>
-      <tspan x="0" dy="12">                            ` / +++OOOOOOOOOOO/ `</tspan>
-      <tspan x="0" dy="12">                          . / OOOSSSSO++OSSSSSO+`</tspan>
-      <tspan x="0" dy="12">                        . OOSSSSSO - ` ` ` ` /OSSSSSS+ `</tspan>
-      <tspan x="0" dy="12">                    -  OSSSSSSO .                : SSSSSSSO .</tspan>
-      <tspan x="0" dy="12">                  : OSSSSSSS /                     OSSSSO+++ .</tspan>
-      <tspan x="0" dy="12">               / OSSSSSSSS /                     +SSSSOOO/ -</tspan>
-      <tspan x="0" dy="12">         `  / OSSSSSO+ /  : -                     - : / +OSSSSO+ -</tspan>
-      <tspan x="0" dy="12">       ` +SSO+ : -  `                                             ` . - / +OSO :</tspan>
-      <tspan x="0" dy="12">    ` ++ :  .                                                                      `  - / + /</tspan>
-      <tspan x="0" dy="12">    .  `                                                                                      ` /</tspan>
-    </text>
+   <!-- Original ASCII artwork, indentation preserved -->
+  <g font-family="monospace" font-size="8.5" font-weight="bold"
+     xml:space="preserve" fill="#1793d1">
+    <text x="18" y="65"><tspan>                                                –</tspan></text>
+    <text x="18" y="76"><tspan>                                              . O+  `</tspan></text>
+    <text x="18" y="87"><tspan>                                            ` OOO /</tspan></text>
+    <text x="18" y="98"><tspan>                                         ` +OOOO :</tspan></text>
+    <text x="18" y="109"><tspan>                                      ` +OOOOOO :</tspan></text>
+    <text x="18" y="120"><tspan>                                      - +OOOOOO+ :</tspan></text>
+    <text x="18" y="131"><tspan>                                  ` / : - : + +OOOO+ :</tspan></text>
+    <text x="18" y="142"><tspan>                                ` / ++++ / +++++++ :</tspan></text>
+    <text x="18" y="153"><tspan>                              ` / ++++++++++++++ :</tspan></text>
+    <text x="18" y="164"><tspan>                            ` / +++OOOOOOOOOOO/ `</tspan></text>
+    <text x="18" y="175"><tspan>                          . / OOOSSSSO++OSSSSSO+`</tspan></text>
+    <text x="18" y="186"><tspan>                        . OOSSSSSO - ` ` ` ` /OSSSSSS+ `</tspan></text>
+    <text x="18" y="197"><tspan>                    -  OSSSSSSO .                : SSSSSSSO .</tspan></text>
+    <text x="18" y="208"><tspan>                  : OSSSSSSS /                     OSSSSO+++ .</tspan></text>
+    <text x="18" y="219"><tspan>               / OSSSSSSSS /                     +SSSSOOO/ -</tspan></text>
+    <text x="18" y="230"><tspan>         `  / OSSSSSO+ /  : -                     - : / +OSSSSO+ -</tspan></text>
+    <text x="18" y="241"><tspan>       ` +SSO+ : -  `                                             ` . - / +OSO :</tspan></text>
+    <text x="18" y="252"><tspan>    ` ++ :  .                                                                      `  - / + /</tspan></text>
+    <text x="18" y="263"><tspan>    .  `                                                                                      ` /</tspan></text>
   </g>
 
   <!-- System information -->
